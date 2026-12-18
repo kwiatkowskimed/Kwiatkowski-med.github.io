@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CardioAssist – Aplikacja kardiologiczna</title>
+  <style>
+    :root {
+      --primary: #1a365d;
+      --accent: #c53030;
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --text: #2d3748;
+      --muted: #718096;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      padding: 2.5rem;
+    }
+    header {
+      border-bottom: 2px solid #edf2f7;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      color: var(--primary);
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.25rem;
+      margin: 1.75rem 0 0.75rem;
+    }
+    p, li { margin-bottom: 0.75rem; }
+    ul { padding-left: 1.25rem; }
+    .contact-box {
+      background: #edf2f7;
+      padding: 1.25rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #edf2f7;
+      font-size: 0.875rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>CardioAssist</h1>
+      <p class="tagline">Mobilne wsparcie kliniczne i edukacyjne dla lekarzy oraz studentów medycyny.</p>
+    </header>
+
+    <section>
+      <h2>O aplikacji</h2>
+      <p>
+        <strong>CardioAssist</strong> to aplikacja mobilna na system Android stworzona z myślą o szybkim dostępie do kluczowych narzędzi, wytycznych oraz materiałów wspierających codzienną praktykę kardiologiczną.
+      </p>
+      <ul>
+        <li>Przejrzysty dostęp do narzędzi wspierających decyzje kliniczne.</li>
+        <li>Działanie w trybie offline w kluczowych modułach.</li>
+        <li>Projektowana przez praktyków z myślą o ergonomii pracy na dyżurze.</li>
+      </ul>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt i wsparcie</h2>
+      <div class="contact-box">
+        <p>Masz pytania dotyczące aplikacji, zgłaszasz błąd lub potrzebujesz wsparcia technicznego?</p>
+        <p>E-mail: <a href="mailto:kwiatkowski.med@gmail.com">kwiatkowski.med@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section id="polityka-prywatnosci">
+      <h2>Polityka prywatności</h2>
+      <p>
+        Aplikacja CardioAssist szanuje prywatność użytkowników. Nie zbieramy ani nie udostępniamy podmiotom trzecim danych osobowych pacjentów. Szczegółowe informacje o przetwarzaniu danych w ramach usług Google Play dostępne są na żądanie pod powyższym adresem e-mail.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 CardioAssist. Wszelkie prawa zastrzeżone.
+    </footer>
+  </div>
+</body>
+</html>
